@@ -12,7 +12,7 @@ class HalamanRiwayat extends JPanel {
         }
     };
     private JLabel status = Theme.label("", 14, false, Theme.REDUP);
-    private JButton muatUlang = Theme.tombol(" jbjkggiujb ulang", false);
+    private JButton muatUlang = Theme.tombol(" jbjkggiujb jbgy", false);
     private int nomorPemuatan;
 
     HalamanRiwayat(Main frame) {
